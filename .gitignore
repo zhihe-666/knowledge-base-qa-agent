@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Data
+chroma_db/
+*.db
+*.sqlite
+*.sqlite3
+
+# Model weights
+OmniParser/weights/
+
+# Docs images (extracted from docx)
+docs/images/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Claude Code local config
+.claude/
+
+# OmniParser (separate repo, clone independently)
+OmniParser/
+
+# Temporary test artifacts
+fanganyi.png
+
+# Logs
+*.log
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
